@@ -1,7 +1,7 @@
 ![libGDX](https://libgdx.badlogicgames.com/img/logo.png)
 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=hA2e3xIuNlk
-" target="_blank"><img src="http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg" 
+" target="_blank"><img src="http://i.ytimg.com/vi/hA2e3xIuNlk/maxresdefault.jpg" 
 alt="IMAGE ALT TEXT HERE" width="510" height="256" border="10" /></a>
 
 This wiki is written and maintained to have all the useful libGDX resources in one place.
