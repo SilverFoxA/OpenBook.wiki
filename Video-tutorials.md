@@ -1,3 +1,3 @@
 * [Block Bunny](https://www.youtube.com/playlist?list=PL-2t7SM0vDfdYJ5Pq9vxeivblbZuFvGJK) - Block Bunny is another video tutorial series which starts from scratch to building up a game. 
 
-* [Youtube laylist by dermetfan](https://www.youtube.com/playlist?list=PLXY8okVWvwZ1FKSWfEki-qXgPRYKsKRSd) - It is one of the useful places to visit in case you are lost. The tutorials are vivid and focuses on key points.
+* [Youtube playlist by dermetfan](https://www.youtube.com/playlist?list=PLXY8okVWvwZ1FKSWfEki-qXgPRYKsKRSd) - It is one of the useful places to visit in case you are lost. The tutorials are vivid and focuses on key points.
