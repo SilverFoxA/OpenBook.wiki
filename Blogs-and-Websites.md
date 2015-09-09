@@ -1,3 +1,4 @@
 * [Martin Run](http://williammora.com/martianrun-opensource-libgdx-game/) - It is a running game. The tutorial itself teaches complete libGDX functionalities and useful features. One need to have basic knowledge on Java and OOPs. The tutorial depict the complete scenario of making a game.
 
 * [GameFromScratch](http://www.gamefromscratch.com/page/LibGDX-Tutorial-series.aspx) - It is an other tutorial series which talks about all the available classes in libGDX to help you grasp the concept faster.
+<li><a href="http://www.appance.com/best-libgdx-gamedev-tutorials/ " target="_blank">Article on libGDX tutorials</a> - One can get many more tutorials within the article.</li>
